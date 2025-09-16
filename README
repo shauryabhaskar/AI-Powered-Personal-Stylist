@@ -1,0 +1,45 @@
+# 👕 AI-Powered Personal Stylist  
+
+An AI-based outfit recommender that suggests clothing based on **occasion and user preferences**. It delivers **personalized fashion recommendations** by learning from user choices and tailoring outfits to different events.  
+
+---
+
+## 🌟 Features
+- 👔 Recommends outfits for **different occasions** (casual, formal, party, etc.)  
+- 🧑‍🤝‍🧑 Learns from **user preferences** for personalized styling  
+- 🎯 Simple and clean interface for quick outfit suggestions  
+- 📊 AI-driven recommendations that adapt over time  
+
+---
+
+## 🛠 Tech Stack
+- **Languages:** Python, JavaScript, HTML, CSS  
+- **Libraries/Frameworks:** TensorFlow, Scikit-learn  
+- **Database:** MySQL  
+- **Tools:** Git, GitHub, Jupyter Notebook  
+
+---
+
+## 🚀 How It Works
+1. User selects **occasion** and provides basic preferences  
+2. AI model analyzes **style data + past user choices**  
+3. System generates a **personalized outfit recommendation**  
+4. Output is displayed with suggested combinations  
+
+---
+
+## 🔮 Future Scope
+- Add **weather-based recommendations** (seasonal clothing)  
+- Integration with **e-commerce platforms**  
+- Use **image recognition** to suggest outfits from uploaded wardrobe photos  
+- Develop a **mobile app** for quick access  
+
+---
+
+## 📫 Contact
+👤 **Shaurya Bhaskar**  
+- LinkedIn: [Shaurya Bhaskar](http://www.linkedin.com/in/contactShauryaBhaskar)  
+- Email: **shaurya.bhaskarr@gmail.com**  
+
+---
+⭐ *Learning by building, and building by learning.*  
