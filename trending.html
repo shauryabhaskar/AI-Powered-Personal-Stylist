@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending Outfits - Gen-E: Your AI Stylist</title>
+    <link rel="stylesheet" href="trending.css">
+    <link rel="stylesheet" href="base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Gen-E</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                <li><a href="trending.html" class="active">Trending</a></li>
+                <li><a href="chatbot.html">AI Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Trending Outfits</h1>
+            <p>Discover the latest fashion trends curated by our AI stylist.</p>
+        </section>
+
+        <section class="trending-slider">
+            <h2 class="section-title">Fashion Highlights</h2>
+            <div class="slider-container">
+              <button class="slider-arrow prev-arrow">&#8249;</button>
+              
+              <div class="slider" id="trending-slider">
+                <div class="slide">
+                  <img src="https://i.pinimg.com/236x/87/20/63/872063c005d8e095e9541808a2909e46.jpg" alt="Summer Breeze">
+                  <p class="slide-caption">Summer Breeze – Casual</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/236x/22/63/ea/2263ea1f7d5e142968b5396bf8ff0b01.jpg" alt="Office Elegance">
+                  <p class="slide-caption">Office Elegance – Formal</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/236x/6f/72/96/6f7296091c0f6f65e17c7dbabef83e6f.jpg" alt="Weekend Getaway">
+                  <p class="slide-caption">Weekend Getaway – Casual</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/474x/b5/e0/61/b5e061d22525897156e20cb3706a817d.jpg" alt="Autumn Collection">
+                  <p class="slide-caption">Autumn Collection – Seasonal</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/236x/e9/69/ae/e969aea81a4290c87fe9308bff10cb03.jpg" alt="Statement Jewelry">
+                  <p class="slide-caption">Statement Jewelry – Accessories</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/236x/8b/88/e1/8b88e150482c00a5d6b0ffdd22552dbc.jpg" alt="Evening Gala">
+                  <p class="slide-caption">Evening Gala – Formal</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/474x/58/55/7c/58557ce7a5042429b2f35e87e7f84fbd.jpg" alt="Winter Essentials">
+                  <p class="slide-caption">Winter Essentials – Seasonal</p>
+                </div>
+                <div class="slide">
+                  <img src="https://i.pinimg.com/474x/0b/ec/24/0bec24f7a1d76bcaddbb2c94b6485616.jpg" alt="Minimalist Watches">
+                  <p class="slide-caption">Minimalist Watches – Accessories</p>
+                </div>
+              </div>
+          
+              <button class="slider-arrow next-arrow">&#8250;</button>
+            </div>
+          </section>          
+
+        <section class="trending-categories">
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">All Trends</button>
+                <button class="category-btn" data-category="casual">Casual</button>
+                <button class="category-btn" data-category="formal">Formal</button>
+                <button class="category-btn" data-category="seasonal">Seasonal</button>
+                <button class="category-btn" data-category="accessories">Accessories</button>
+            </div>
+
+            <div class="trending-grid" id="trending-grid">
+                <!-- Casual -->
+                <div class="trend-card" data-category="casual">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/66/79/4a/66794af6b59414380e7b8a0a06e08ffb.jpg" alt="Casual trend 1">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Summer Breeze</h3>
+                      <div class="trend-tags">
+                        <span>Summer</span>
+                        <span>Casual</span>
+                        <span>Lightweight</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> H&M</p>
+                      <p class="trend-price"><strong>Linen Shirt:</strong> ₹2099</p>
+                      <p class="trend-price"><strong>Linen Pants:</strong> ₹1599</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="casual">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/736x/a0/ab/36/a0ab360c222252117918c05fc4bacb95.jpg" alt="Casual trend 2">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Weekend Getaway</h3>
+                      <div class="trend-tags">
+                        <span>Casual</span>
+                        <span>Comfortable</span>
+                        <span>Versatile</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Levi's</p>
+                      <p class="trend-price"><strong>Top:</strong> ₹999</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹1599</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="casual">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/a8/f7/d5/a8f7d53c34cdd5a61a211aa85b25f128.jpg" alt="Casual trend 3">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Urban Explorer</h3>
+                      <div class="trend-tags">
+                        <span>Casual</span>
+                        <span>Streetwear</span>
+                        <span>Modern</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Zara</p>
+                      <p class="trend-price"><strong>Jacket:</strong> ₹2999</p>
+                      <p class="trend-price"><strong>T-shirt:</strong> ₹799</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹1999</p>
+                    </div>
+                  </div>
+                  
+
+                <!-- Formal -->
+                <div class="trend-card" data-category="formal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/736x/74/2a/6f/742a6f1b85e1c8e2ce0121adf0bc903f.jpg" alt="Formal trend 1">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Office Elegance</h3>
+                      <div class="trend-tags">
+                        <span>Business</span>
+                        <span>Professional</span>
+                        <span>Elegant</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Mango</p>
+                      <p class="trend-price"><strong>Long Coat:</strong> ₹2899</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹1699</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="formal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/736x/d0/11/8a/d0118a6fdac74b72a85861956adb6d71.jpg" alt="Formal trend 2">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Evening Gala</h3>
+                      <div class="trend-tags">
+                        <span>Formal</span>
+                        <span>Elegant</span>
+                        <span>Evening</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Ralph Lauren</p>
+                      <p class="trend-price"><strong>Blazer:</strong> ₹4999</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹2999</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="formal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/736x/6d/69/87/6d698725cb1778b5a31b78cd5a5770ca.jpg" alt="Formal trend 3">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Modern Sophistication</h3>
+                      <div class="trend-tags">
+                        <span>Formal</span>
+                        <span>Contemporary</span>
+                        <span>Refined</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Hugo Boss</p>
+                      <p class="trend-price"><strong>Short Jacket:</strong> ₹3099</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹2099</p>
+                    </div>
+                  </div>
+                  
+
+                <!-- Seasonal -->
+                <div class="trend-card" data-category="seasonal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/736x/69/ac/f3/69acf3eeca865f72bde6e36cf04addec.jpg" alt="Seasonal trend 1">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Autumn Collection</h3>
+                      <div class="trend-tags">
+                        <span>Fall</span>
+                        <span>Layered</span>
+                        <span>Cozy</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Abercrombie</p>
+                      <p class="trend-price"><strong>Sweater:</strong> ₹2499</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹2299</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="seasonal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/6b/ee/12/6bee1238a881732e40423cfe78d038dd.jpg" alt="Seasonal trend 2">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Winter Essentials</h3>
+                      <div class="trend-tags">
+                        <span>Winter</span>
+                        <span>Warm</span>
+                        <span>Stylish</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Uniqlo</p>
+                      <p class="trend-price"><strong>Long Coat:</strong> ₹3999</p>
+                      <p class="trend-price"><strong>Skirt:</strong> ₹1899</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="seasonal">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/df/96/23/df962396be36402af16d08fecedfa99f.jpg" alt="Seasonal trend 3">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Spring Revival</h3>
+                      <div class="trend-tags">
+                        <span>Spring</span>
+                        <span>Fresh</span>
+                        <span>Colorful</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> ASOS</p>
+                      <p class="trend-price"><strong>Shirt:</strong> ₹2499</p>
+                      <p class="trend-price"><strong>Pants:</strong> ₹1999</p>
+                    </div>
+                  </div>
+                  
+
+                <!-- Accessories -->
+                <div class="trend-card" data-category="accessories">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/c2/43/4f/c2434f36b31dd882206314789b18c0bf.jpg" alt="Accessories trend 1">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Statement Jewelry</h3>
+                      <div class="trend-tags">
+                        <span>Accessories</span>
+                        <span>Bold</span>
+                        <span>Elegant</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Swarovski</p>
+                      <p class="trend-price"><strong>Sweater:</strong> ₹999-₹4999</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="accessories">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/39/77/5e/39775ea0c56f2b50327a3779efc25af9.jpg" alt="Accessories trend 2">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Minimalist Watches</h3>
+                      <div class="trend-tags">
+                        <span>Accessories</span>
+                        <span>Minimalist</span>
+                        <span>Timeless</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Daniel Wellington</p>
+                      <p class="trend-price"><strong>Sweater:</strong> ₹9,999-₹1,00,999</p>
+                    </div>
+                  </div>
+                  
+                  <div class="trend-card" data-category="accessories">
+                    <div class="trend-image">
+                      <img src="https://i.pinimg.com/474x/ae/96/3e/ae963ec9ba46ded9284ab3f26f488d40.jpg" alt="Accessories trend 3">
+                    </div>
+                    <div class="trend-info">
+                      <h3>Designer Bags</h3>
+                      <div class="trend-tags">
+                        <span>Accessories</span>
+                        <span>Luxury</span>
+                        <span>Functional</span>
+                      </div>
+                      <p class="trend-brand"><strong>Brand:</strong> Michael Kors</p>
+                      <p class="trend-price"><strong>Sweater:</strong> ₹10,999-₹9,99,999</p>
+                    </div>
+                  </div>                  
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Gen-E</div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                        <li><a href="trending.html">Trending</a></li>
+                        <li><a href="chatbot.html">AI Chat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:@gen-e.com">Gen-e@gmail.com</a></li>
+                        <li><a href="tel:+91 97111553342">+91 97111553342</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gen-E. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    // SLIDER FUNCTIONALITY
+    const slider = document.getElementById('trending-slider');
+    const prevArrow = document.querySelector('.prev-arrow');
+    const nextArrow = document.querySelector('.next-arrow');
+  
+    if (slider && prevArrow && nextArrow) {
+      prevArrow.addEventListener('click', () => {
+        slider.scrollBy({ left: -300, behavior: 'smooth' });
+      });
+  
+      nextArrow.addEventListener('click', () => {
+        slider.scrollBy({ left: 300, behavior: 'smooth' });
+      });
+    }
+  
+    // CATEGORY FILTER FUNCTIONALITY
+    const filterButtons = document.querySelectorAll('.category-btn');
+    const allTrendCards = document.querySelectorAll('.trend-card');
+  
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const category = button.getAttribute('data-category');
+  
+        // Update active button
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+  
+        // Filter cards
+        allTrendCards.forEach(card => {
+          const matches = card.getAttribute('data-category') === category || category === 'all';
+          card.style.display = matches ? 'block' : 'none';
+        });
+      });
+    });
+  });
+    </script>
+</body>
+</html>

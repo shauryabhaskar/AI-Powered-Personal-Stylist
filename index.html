@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gen-E: Your AI Stylist</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">GEN-E</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                <li><a href="trending.html">Trending</a></li>   
+                <li><a href="chatbot.html">AI Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="overlay"></div>
+
+            <video autoplay muted loop playsinline class="hero-bg-video">
+                <source src="videos/Screen Recording 2025-04-08 at 9.33.58 PM.mov" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        
+            
+            <div class="hero-content">
+                <h1 class="fade-in">GEN-E: Your AI Stylist,<br>Your Style Evolution!</h1>
+                <p class="fade-in">Discover your perfect style with our AI-powered fashion recommendations tailored just for you.</p>
+                <a href="login.html" class="btn primary-btn fade-in">Get Started</a>
+            </div>
+        
+            <div class="scroll-indicator">
+                <a href="#intro">
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                    <div class="chevron"></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="intro" class="intro">
+            <h2 class="section-title">Discover the Power of AI Styling</h2>
+            <div class="features">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">👗</div>
+                    <h3>Personalized Recommendations</h3>
+                    <p>Our AI analyzes your preferences and style to create perfect outfit recommendations.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Occasion-Based Styling</h3>
+                    <p>Get outfit ideas for any event, from casual outings to formal gatherings.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">📈</div>
+                    <h3>Trend Analysis</h3>
+                    <p>Stay ahead of fashion trends with AI-curated style insights and recommendations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2 class="section-title">How GEN-E Works</h2>
+            <div class="steps">
+                <div class="step" data-aos="fade-right">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Explore Your Style</h3>
+                        <p>Browse through style categories based on your mood, vibe, or the occasion.</p>
+                    </div>
+                </div>
+                <div class="step" data-aos="fade-right" data-aos-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Pick Curated Outfits</h3>
+                        <p>Choose from handpicked outfit combos designed for specific events like parties, dates, interviews, or everyday looks.</p>
+                    </div>
+                </div>
+                <div class="step" data-aos="fade-right" data-aos-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Stay on Trend</h3>
+                        <p>Check out the latest fashion trends and discover what’s currently hot — updated regularly to keep your style fresh.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trending-preview">
+            <div class="section-header">
+                <h2 class="section-title">Trending Outfits</h2>
+                <a href="trending.html" class="view-all">View All <span class="arrow">→</span></a>
+            </div>
+            <div class="outfit-grid">
+                <div class="outfit-card" data-aos="fade-up">
+                    <div class="outfit-image">
+                        <img src="https://i.pinimg.com/236x/f6/0f/56/f60f567c48c0fb87688151def14bb2b3.jpg" alt="Trending outfit 1">
+                    </div>
+                    <div class="outfit-info">
+                        <h3>Summer Collection 1</h3>
+                        <p>Casual • Elegant • Comfortable</p>
+                    </div>
+                </div>
+                <div class="outfit-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="outfit-image">
+                        <img src="https://i.pinimg.com/474x/c4/bd/0e/c4bd0e7bfdf50fe2abb0288ef60fc3f2.jpg" alt="Trending outfit 2">
+                    </div>
+                    <div class="outfit-info">
+                        <h3>Summer Collection 2</h3>
+                        <p>Casual • Elegant • Comfortable</p>
+                    </div>
+                </div>
+                <div class="outfit-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/0e/c7/b1/0ec7b1ce52aa5d7c7549d0351b2d8fb0.jpg" alt="Trending outfit 3">
+                    </div>
+                    <div class="outfit-info">
+                        <h3>Summer Collection 3</h3>
+                        <p>Casual • Elegant • Comfortable</p>
+                    </div>
+                </div>
+                <div class="outfit-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="outfit-image">
+                        <img src="https://i.pinimg.com/474x/71/5e/2b/715e2b633187ddc5d112d222eb61e78d.jpg" alt="Trending outfit 4">
+                    </div>
+                    <div class="outfit-info">
+                        <h3>Summer Collection 4</h3>
+                        <p>Casual • Elegant • Comfortable</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Get Personalized Recommendations</h2>
+                <p>Our AI stylist will create custom outfit recommendations based on your unique style, body type, and preferences.</p>
+                <a href="outfit-picker.html" class="btn primary-btn">Try Outfit Picker</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Gen-E</div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                        <li><a href="trending.html">Trending</a></li>
+                        <li><a href="chatbot.html">AI Chat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:@gen-e.com">Gen-e@gmail.com</a></li>
+                        <li><a href="tel:+91 97111553342">+91 97111553342</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gen-E. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

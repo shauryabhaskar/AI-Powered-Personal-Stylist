@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outfit Picker - Gen-E: Your AI Stylist</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="outfitpicker.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Gen-E</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="outfit-picker.html" class="active">Outfit Picker</a></li>
+                <li><a href="trending.html">Trending</a></li>
+                <li><a href="chatbot.html">AI Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main>
+        <section class="page-header">
+            <h1>Occasion-Based Outfit Picker</h1>
+            <p>Select an occasion below and our AI will recommend the perfect outfits for your event.</p>
+        </section>
+
+        <section class="outfit-picker">
+            <div class="occasion-selector">
+              <button class="occasion-btn active" data-occasion="party">Party</button>
+              <button class="occasion-btn" data-occasion="wedding">Wedding</button>
+              <button class="occasion-btn" data-occasion="gym">Gym</button>
+              <button class="occasion-btn" data-occasion="office">Office</button>
+              <button class="occasion-btn" data-occasion="casual">Casual</button>
+            </div>
+      
+            <div class="outfits-container">
+              <div class="outfit-group active" id="party-outfits">
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/474x/f2/8d/d9/f28dd93178667f6fec1d2a95912ae68f.jpg" alt="Party outfit 1">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Elegant Evening</h3>
+                    <p>A sophisticated outfit perfect for cocktail parties and evening events.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> Zara</p>
+                    <p class="outfit-price"><strong>Top:</strong> ₹1899</p>
+                    <p class="outfit-price"><strong>Bottom:</strong> ₹2099</p>
+                  </div>
+                </div>
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/37/f5/c2/37f5c2f5af1d885f1e430b996b264459.jpg" alt="Party outfit 2">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Casual Chic</h3>
+                    <p>Stylish yet comfortable for more relaxed gatherings.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> H&M</p>
+                    <p class="outfit-price"><strong>Top:</strong> ₹1499</p>
+                    <p class="outfit-price"><strong>Bottoms:</strong> ₹1999</p>
+                  </div>
+                </div>
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/e9/ec/eb/e9eceb24e271f808adc3b4999e79ef25.jpg" alt="Party outfit 3">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Night Out</h3>
+                    <p>Perfect for dancing and nightlife activities.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> Mango</p>
+                    <p class="outfit-price"><strong>T-Shirt:</strong> ₹999</p>
+                    <p class="outfit-price"><strong>Bottoms:</strong> ₹1899</p>
+                  </div>
+                </div>
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/736x/f6/51/3d/f6513deeb6a312151bcf52c71bfbb9f9.jpg" alt="Party outfit 4">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Statement Style</h3>
+                    <p>Bold and eye-catching for special celebrations.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> Bershka</p>
+                    <p class="outfit-price"><strong>Jacket:</strong> ₹3299</p>
+                    <p class="outfit-price"><strong>Bottoms:</strong> ₹2999</p>
+                  </div>
+                </div>
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/474x/02/e4/d3/02e4d35bb20fd9bf215ce3ff02428d05.jpg" alt="Party outfit 5">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Modern Glamour</h3>
+                    <p>Elegant with a modern twist for upscale events.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> Topshop</p>
+                    <p class="outfit-price"><strong>Blazer:</strong> ₹4999</p>
+                    <p class="outfit-price"><strong>Bottoms:</strong> ₹2999</p>
+                  </div>
+                </div>
+                <div class="outfit-card fade-in">
+                  <div class="outfit-image">
+                    <img src="https://i.pinimg.com/474x/70/88/4d/70884d3d37e96611766adc04be674920.jpg" alt="Party outfit 6">
+                  </div>
+                  <div class="outfit-info">
+                    <h3>Celebration Ready</h3>
+                    <p>Trendy and youthful for birthday parties and celebrations.</p>
+                    <p class="outfit-brand"><strong>Brand:</strong> River Island</p>
+                    <p class="outfit-price"><strong>Price:</strong> ₹6999</p>
+                    </div>
+                    </div>
+                </div>
+                <!-- Wedding Outfits -->
+                <div class="outfit-group" id="wedding-outfits">
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/2e/8c/55/2e8c55a4bdf947c7a3231f874b8dee5f.jpg" alt="Wedding outfit 1">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Formal Elegance</h3>
+                        <p>A timeless formal outfit suitable for wedding ceremonies.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Ted Baker</p>
+                        <p class="outfit-price"><strong>Dress:</strong> ₹4999</p>
+                        <p class="outfit-price"><strong>Suit:</strong> ₹9999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/29/59/7e/29597ea24a3d5ff7e606eb38abfccdb8.jpg" alt="Wedding outfit 2">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Semi-Formal Attire</h3>
+                        <p>Perfect balance between formal and comfortable for wedding receptions.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Coast</p>
+                        <p class="outfit-price"><strong>Shirt:</strong> ₹1599</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/20/ae/90/20ae90a9e357d7f0bac49aadacdd93ba.jpg" alt="Wedding outfit 3">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Garden Wedding</h3>
+                        <p>Light and airy outfit perfect for outdoor ceremonies.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Reiss</p>
+                        <p class="outfit-price"><strong>Dress:</strong> ₹2900</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/23/a3/fa/23a3fafeb9102db19b58ad709b831c7b.jpg" alt="Wedding outfit 4">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Evening Sophistication</h3>
+                        <p>Sophisticated and elegant for evening wedding celebrations.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Phase Eight</p>
+                        <p class="outfit-price"><strong>Blazer:</strong> ₹6999</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/1a/75/0b/1a750b7e2bd1c1fa20a143697d54c593.jpg" alt="Wedding outfit 5">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Contemporary Chic</h3>
+                        <p>Modern and chic for contemporary wedding venues.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Whistles</p>
+                        <p class="outfit-price"><strong>Lehanga:</strong> ₹8000</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/15/6a/17/156a17aac25fb0e6b70786ab3659e54c.jpg" alt="Wedding outfit 6">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Classic Refinement</h3>
+                        <p>Classic and refined for traditional wedding ceremonies.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Hobbs</p>
+                        <p class="outfit-price"><strong>Price:</strong> ₹5000</p>
+                      </div>
+                    </div>
+                  </div>                  
+
+                <!-- Gym Outfits -->
+                <div class="outfit-group" id="gym-outfits">
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/3a/39/a4/3a39a4d91d6d753ff4be85d8a3e9c057.jpg" alt="Gym outfit 1">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Performance Wear</h3>
+                        <p>Functional and stylish outfit for high-intensity workouts.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Nike</p>
+                        <p class="outfit-price"><strong>Vest:</strong> ₹1899</p>
+                        <p class="outfit-price"><strong>Lower:</strong> ₹2099</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/45/cd/8e/45cd8e5909cf7c98c3b2d1e19b7cf042.jpg" alt="Gym outfit 2">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Yoga Ensemble</h3>
+                        <p>Comfortable and flexible outfit for yoga and low-impact exercises.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Lululemon</p>
+                        <p class="outfit-price"><strong>Jacket:</strong> ₹2199</p>
+                        <p class="outfit-price"><strong>Leggings:</strong> ₹1799</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/84/8d/ce/848dceb1b9287833f3b7b61a17c47183.jpg" alt="Gym outfit 3">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Running Gear</h3>
+                        <p>Breathable and lightweight outfit for running and cardio.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Adidas</p>
+                        <p class="outfit-price"><strong>SweatShirt:</strong> ₹1999</p>
+                        <p class="outfit-price"><strong>Shorts:</strong> ₹1399</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/89/e7/b3/89e7b37ec50ac6b8e2e62a76e2331476.jpg" alt="Gym outfit 4">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Strength Training</h3>
+                        <p>Durable and supportive for strength training sessions.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Under Armour</p>
+                        <p class="outfit-price"><strong>Compressed Shirt:</strong> ₹3999</p>
+                        <p class="outfit-price"><strong>Lower:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/29/92/eb/2992eb08ea57921baf5fa5dedcf97604.jpg" alt="Gym outfit 5">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>All-Purpose Fitness</h3>
+                        <p>Stylish and functional for all types of workouts.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Gymshark</p>
+                        <p class="outfit-price"><strong>Hoodie:</strong> ₹3999</p>
+                        <p class="outfit-price"><strong>Shorts:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/44/ce/51/44ce51308a02eb005a3ae54412b02114.jpg" alt="Gym outfit 6">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Athleisure Style</h3>
+                        <p>Comfortable and stylish for both workouts and athleisure wear.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Puma</p>
+                        <p class="outfit-price"><strong>Top:</strong> ₹2399</p>
+                        <p class="outfit-price"><strong>Leggings:</strong> ₹1999</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+
+                <!-- Office Outfits -->
+                <div class="outfit-group" id="office-outfits">
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/8c/eb/f0/8cebf0c54eb46f2d69b233e91014adeb.jpg" alt="Office outfit 1">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Business Professional</h3>
+                        <p>Polished and professional outfit for formal business settings.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Hugo Boss</p>
+                        <p class="outfit-price"><strong>Blazer:</strong> ₹5999</p>
+                        <p class="outfit-price"><strong>Vest:</strong> ₹1999</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/94/fb/10/94fb1052ee54685c7095ca4accad2035.jpg" alt="Office outfit 2">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Smart Casual</h3>
+                        <p>Balanced outfit for modern, flexible workplaces.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> J.Crew</p>
+                        <p class="outfit-price"><strong>Polo:</strong> ₹2899</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/9e/1d/08/9e1d089cbe3f68e87be8cc8a6f23155a.jpg" alt="Office outfit 3">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Business Casual</h3>
+                        <p>Professional yet comfortable for everyday office wear.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Banana Republic</p>
+                        <p class="outfit-price"><strong>Shirt:</strong> ₹1799</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹2099</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/ef/57/eb/ef57eb252c9f22eb5c87e3edd07d7251.jpg" alt="Office outfit 4">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Corporate Classic</h3>
+                        <p>Classic and timeless for traditional corporate environments.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Brooks Brothers</p>
+                        <p class="outfit-price"><strong>Sweater:</strong> ₹3199</p>
+                        <p class="outfit-price"><strong>Trouser:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/f6/e8/41/f6e841c34b2e57125af0c70c0713332f.jpg" alt="Office outfit 5">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Modern Minimalist</h3>
+                        <p>Modern and minimalist for contemporary office spaces.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Theory</p>
+                        <p class="outfit-price"><strong>Sweater:</strong> ₹2199</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/bf/84/89/bf84897d693a51a48d8b6262f7a5f806.jpg" alt="Office outfit 6">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Executive Style</h3>
+                        <p>Elegant and sophisticated for executive-level positions.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Ann Taylor</p>
+                        <p class="outfit-price"><strong>Blazer:</strong> ₹4899</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹2000</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+
+                <!-- Casual Outfits -->
+                <div class="outfit-group" id="casual-outfits">
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/3c/b5/fd/3cb5fdf8f6c1eddbabff811725dca346.jpg" alt="Casual outfit 1">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Weekend Denim</h3>
+                        <p>Classic denim look perfect for weekend outings.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Levi's</p>
+                        <p class="outfit-price"><strong>Shirt:</strong> ₹1999</p>
+                        <p class="outfit-price"><strong>Bottoms:</strong> ₹1799</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/c4/e9/68/c4e968ef5d5fccff6cb77398c31e9ce6.jpg" alt="Casual outfit 2">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Everyday Comfort</h3>
+                        <p>Comfortable and relaxed for everyday wear.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Gap</p>
+                        <p class="outfit-price"><strong>Oversized-Tee:</strong> ₹999</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1899</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/ba/de/2a/bade2a93126556bf9ba07d00f4353827.jpg" alt="Casual outfit 3">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Coffee Date</h3>
+                        <p>Trendy and stylish for coffee dates and casual meetups.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Urban Outfitters</p>
+                        <p class="outfit-price"><strong>Cardigan:</strong> ₹1999</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1399</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/c7/9a/b8/c79ab8a98beae11dcc8676564f99d142.jpg" alt="Casual outfit 4">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Minimalist Style</h3>
+                        <p>Simple and minimalist for a clean, effortless look.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Uniqlo</p>
+                        <p class="outfit-price"><strong>Jacket:</strong> ₹2999</p>
+                        <p class="outfit-price"><strong>T-shirt:</strong> ₹899</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1499</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/d2/98/aa/d298aad83b494b9e93d88dbfde6b7f13.jpg" alt="Casual outfit 5">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Boho Chic</h3>
+                        <p>Bohemian-inspired look for a relaxed, artistic vibe.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Free People</p>
+                        <p class="outfit-price"><strong>Sweater:</strong> ₹2099</p>
+                        <p class="outfit-price"><strong>Pants:</strong> ₹1599</p>
+                      </div>
+                    </div>
+                  
+                    <div class="outfit-card">
+                      <div class="outfit-image">
+                        <img src="https://i.pinimg.com/736x/eb/c8/8e/ebc88e59d45ed06562da7375e825beef.jpg" alt="Casual outfit 6">
+                      </div>
+                      <div class="outfit-info">
+                        <h3>Timeless Casual</h3>
+                        <p>Classic and timeless for versatile everyday styling.</p>
+                        <p class="outfit-brand"><strong>Brand:</strong> Madewell</p>
+                        <p class="outfit-price"><strong>Shirt:</strong> ₹2199</p>
+                        <p class="outfit-price"><strong>Linen Pants:</strong> ₹2999</p>
+                      </div>
+                    </div>
+                  </div>                  
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Gen-E</div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                        <li><a href="trending.html">Trending</a></li>
+                        <li><a href="chatbot.html">AI Chat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:@gen-e.com">Gen-e@gmail.com</a></li>
+                        <li><a href="tel:+91 97111553342">+91 97111553342</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gen-E. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const occasionButtons = document.querySelectorAll('.occasion-btn');
+            const outfitGroups = document.querySelectorAll('.outfit-group');
+            
+            occasionButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const occasion = this.getAttribute('data-occasion');
+                    
+                    
+                    occasionButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    outfitGroups.forEach(group => group.classList.remove('active'));
+                    document.getElementById(`${occasion}-outfits`).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monochrome Login & Signup</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="forms-container">
+      <div class="form-box">
+        <div class="toggle-container">
+          <div class="toggle-btn">
+            <button id="login-toggle" class="active">Login</button>
+            <button id="signup-toggle">Sign Up</button>
+            <div class="slider"></div>
+          </div>
+        </div>
+        
+        <div class="forms-wrapper">
+          <!-- Login Form -->
+          <form id="login-form" class="form active" action="outfit-picker.html" method="post">
+            <h2>Welcome Back</h2>
+            <div class="input-group">
+              <div class="input-field">
+                <input type="email" id="login-email" required>
+                <label for="login-email">Email</label>
+                <div class="error-message"></div>
+              </div>
+               <div class="input-field">
+                <input type="password" id="login-password" required>
+                <label for="login-password">Password</label>
+                <div class="password-toggle" onclick="togglePassword('login-password', this)">
+                </div>
+                <div class="error-message"></div>
+              </div>
+            </div>
+            
+            <div class="forgot-password">
+              <a href="#">Forgot Password?</a>
+            </div>
+            
+            <button type="submit" class="submit-btn">Login</button>
+          </form>
+          
+          <!-- Signup Form -->
+          <form id="signup-form" class="form" action="outfit-picker.html" method="post">
+            <h2>Create Account</h2>
+            <div class="input-group">
+              <div class="input-field">
+                <input type="text" id="signup-name" required>
+                <label for="signup-name">Full Name</label>
+                <div class="error-message"></div>
+              </div>
+               <div class="input-field">
+                <input type="email" id="signup-email" required>
+                <label for="signup-email">Email</label>
+                <div class="error-message"></div>
+              </div>
+               <div class="input-field">
+                <input type="password" id="signup-password" required>
+                <label for="signup-password">Password</label>
+                <div class="password-toggle" onclick="togglePassword('signup-password', this)">
+                </div>
+                <div class="error-message"></div>
+              </div>
+               <div class="input-field">
+                <input type="password" id="signup-confirm-password" required>
+                <label for="signup-confirm-password">Confirm Password</label>
+                <div class="password-toggle" onclick="togglePassword('signup-confirm-password', this)">
+                </div>
+                <div class="error-message"></div>
+              </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="loginscript.js"></script>
+</body>
+</html>

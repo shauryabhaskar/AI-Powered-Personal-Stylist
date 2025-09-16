@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat - Gen-E: Your AI Stylist</title>
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="stylesheet" href="base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Gen-E</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                <li><a href="trending.html">Trending</a></li>
+                <li><a href="chatbot.html" class="active">AI Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="chat-container">
+            <div class="chat-header">
+                <h1>Welcome to Your AI Stylist!</h1>
+                <p>Got a fashion question? I’ve got the answers! Ask me anything about style, trends, or what to wear!</p>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message fade-in">
+                    <div class="message-content">
+                        <p>Just say something like: "Show me casual outfits for summer" or "Help me pick a date night look."
+                            Let’s find your perfect style!</p>
+                        <span class="message-time">12:00 PM</span>
+                    </div>
+                </div>
+                </div>
+
+            <div class="chat-input">
+                <textarea id="user-input" placeholder="Ask about outfit recommendations..." rows="1"></textarea>
+                <button id="send-button" class="send-button" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Gen-E</div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="outfit-picker.html">Outfit Picker</a></li>
+                        <li><a href="trending.html">Trending</a></li>
+                        <li><a href="chatbot.html">AI Chat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:@gen-e.com">Gen-e@gmail.com</a></li>
+                        <li><a href="tel:+91 97111553342">+91 97111553342</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gen-E. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="chatbot.js"></script>
+</body>
+</html>

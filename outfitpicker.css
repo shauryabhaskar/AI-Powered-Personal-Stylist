@@ -1,0 +1,204 @@
+:root {
+  --primary-color: rgba(144, 51, 231, 0.968);
+  --secondary-color: #f8f9fa;
+  --text-color: #333;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --transition: 0.3s ease;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text-dark);
+  background: var(--background-gradient);
+  line-height: 1.6;
+  background-image: url(images/pexels-martinpechy-2078266.jpg);
+}
+
+/* Main Section */
+.outfit-picker {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* Occasion Buttons */
+.occasion-selector {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.occasion-btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--border-radius-md);
+  background: white;
+  border: 1px solid #e0e0e0;
+  font-weight: 600;
+  color: var(--text-color);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+}
+
+.occasion-btn:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.occasion-btn.active {
+  background: var(--primary-color);
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+/* Outfit Grid */
+.outfits-container {
+  position: relative;
+  min-height: 400px;
+}
+
+.outfit-group {
+  display: none;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.outfit-group.active {
+  display: grid;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.outfit-card {
+  background: white;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.outfit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.outfit-image {
+  height: 350px;
+  overflow: hidden;
+}
+
+.outfit-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+
+.outfit-card:hover .outfit-image img {
+  transform: scale(1.05);
+}
+
+/* Removed .outfit-hover + .outfit-details inside image */
+
+/* Below image info */
+.outfit-info {
+  padding: 1.5rem;
+}
+
+.outfit-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.outfit-info p {
+  margin-bottom: 1rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.outfit-brand {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.outfit-price {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.outfit-tip {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--border-radius-sm);
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.secondary-btn {
+  background: var(--secondary-color);
+  color: var(--text-color);
+  border: 1px solid #e0e0e0;
+}
+
+.secondary-btn:hover {
+  background: #e9ecef;
+}
+
+/* Fade Animation */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .outfit-group {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .outfit-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .occasion-selector {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .occasion-btn {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+  }
+}
+
+#party-outfits.active {
+  display: grid;
+}
